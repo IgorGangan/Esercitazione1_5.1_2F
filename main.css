@@ -1,0 +1,21 @@
+.prenota {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+input:user-invalid {
+	border: 2px solid crimson;
+}
+
+input:user-valid {
+	border: 2px solid seagreen;
+}
+
+.prenota input {
+  width: 99%;
+  padding: 10px;
+  border: 1px solid #999;
+  flex: 1;
+}
