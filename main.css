@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 .prenota {
   max-width: 500px;
   margin: 40px auto;
@@ -5,17 +9,61 @@
   border: 1px solid #ccc;
 }
 
-input:user-invalid {
-	border: 2px solid crimson;
+.gruppo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 15px;
 }
 
-input:user-valid {
-	border: 2px solid seagreen;
+.riga {
+  display: flex;
+  gap: 15px;
 }
 
-.prenota input {
-  width: 99%;
+.telefono {
+  flex: 2;
+}
+
+.cap {
+  flex: 1;
+}
+
+.campo {
+  width: 100%;
   padding: 10px;
   border: 1px solid #999;
-  flex: 1;
+}
+
+.campo:user-invalid {
+  border: 2px solid crimson;
+}
+
+.campo:user-valid {
+  border: 2px solid seagreen;
+}
+
+.campo:focus {
+  background-color: lightyellow;
+}
+
+.tipi {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.pulsanti {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.annulla {
+  background-color: lightgray;
+}
+
+.invia {
+  background-color: seagreen;
+  color: white;
 }

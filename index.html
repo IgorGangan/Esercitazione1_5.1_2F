@@ -1,52 +1,67 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="main.css">
-    <title>Cicloficina Franco</title>
+    <title>Ciclofficina Franco</title>
   </head>
   <body>
-    <form class="prenota" action="/prenota" method="get">
+    <form class="prenota" action="/prenota" method="post">
       <h2>Prenota una riparazione</h2>
-      
-      <label for="nomecognome">Nome e Cognome</label>
-      <input id="nomecognome" type="text" placeholder="Nome e cognome" required /> <br>
 
-      <label for="email">Email</label>
-      <input id="email" type="email" placeholder="cechetto123@gmail.com" required /> <br>
+      <div class="gruppo">
+        <label for="nomecognome">Nome e Cognome</label>
+        <input class="campo" id="nomecognome" name="nome" type="text" placeholder="Mario Rossi" required />
+      </div>
 
-      <label for="telefono">Telefono</label>
-      <input id="telefono" name="tel" type="tel" placeholder="3713713711" required/> <br>
+      <div class="gruppo">
+        <label for="email">Email</label>
+        <input class="campo" id="email" name="email" type="email" placeholder="cechetto123@gmail.com" required />
+      </div>
 
-      <label for="cap">CAP</label>
-      <input id="cap" name="cap" pattern="[0-9]{5}" max="5" placeholder="30027" required/>
+      <div class="riga">
+        <div class="gruppo telefono">
+          <label for="telefono">Telefono</label>
+          <input class="campo" id="telefono" name="tel" type="tel" placeholder="3713713711" required />
+        </div>
 
-      <fieldset>
+        <div class="gruppo cap">
+          <label for="cap">CAP</label>
+          <input class="campo" id="cap" name="cap" type="text" pattern="[0-9]{5}" placeholder="30027" required />
+        </div>
+      </div>
+
+      <fieldset class="tipi">
         <legend>Tipo di bici</legend>
-        <label><input type="radio" name="bici" value="city" required/> City bike</label>
-        <label
-          ><input type="radio" name="bici" value="mtb" required/> Mountain bike</label
-        >
-        <label><input type="radio" name="bici" value="corsa" required/> Corsa</label>
+        <label><input type="radio" name="bici" value="city" required /> City bike</label>
+        <label><input type="radio" name="bici" value="mtb" required /> Mountain bike</label>
+        <label><input type="radio" name="bici" value="corsa" required /> Corsa</label>
       </fieldset>
 
-      <label for="data">Giorno</label>
-      <input id="data" name="data" type="date" required/>
+      <div class="riga">
+        <div class="gruppo">
+          <label for="data">Giorno</label>
+          <input class="campo" id="data" name="data" type="date" required />
+        </div>
 
-      <label for="problema">Descrivi il problema</label>
-      <input id="problema" name="problema" minlength="20" maxlength="500" required/>
+        <div class="gruppo">
+          <label for="quante">Quante bici porti?</label>
+          <input class="campo" id="quante" name="quante" type="number" min="1" max="3" />
+        </div>
+      </div>
 
-      <label for="quante">Quante bici porti?</label>
-      <input id="quante" type="number" min="1" max="3" />
+      <div class="gruppo">
+        <label for="problema">Descrivi il problema</label>
+        <textarea class="campo" id="problema" name="problema" minlength="20" maxlength="500" required></textarea>
+      </div>
 
-      <label
-        ><input type="checkbox" name="privacy" required/> Accetto il trattamento dei
-        dati</label
-      >
+      <label><input type="checkbox" name="privacy" required /> Accetto il trattamento dei dati</label>
 
-      <button type="button">Annulla</button>
-      <button type="submit">Prenota</button>
+      <div class="pulsanti">
+        <button class="annulla" type="button">Annulla</button>
+        <button class="invia" type="submit">Prenota</button>
+      </div>
     </form>
   </body>
 </html>
